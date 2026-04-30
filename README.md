@@ -15,4 +15,6 @@ Valentina</a></h1>
 
 💻 Experiencia con Python, SQL, Power BI, análisis de datos, modelamiento y visualización de información
 
-<h2> 🚀 Sobre mi </h2>
+<h2> ⚡ Tecnologías conocidas </h2>
+
+[![My Skills](https://skillicons.dev/icons?i=git,aws,docker,kubernetes,kafka,py,r,mysql,postgres,java,terraform,html,css,js)](https://skillicons.dev)
