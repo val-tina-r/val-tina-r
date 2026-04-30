@@ -25,6 +25,4 @@ Valentina</a></h1>
 <a href="https://pytorch.org/" target="_blank"> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=PyTorch&logoColor=white" alt="Pytorch"/> </a>
 <a href="https://scikit-learn.org/" target="_blank"> <img src="https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="scikit_learn"/> </a>
 
-[![My Skills](https://skillicons.dev/icons?i=git,aws,docker,kubernetes,kafka,py,r,mysql,postgres,java,terraform,html,css,js)](https://skillicons.dev)
-
-<h2> 📂 Proyectos destacados </h2>
+[![My Skills](https://skillicons.dev/icons?i=git,github,aws,docker,kubernetes,kafka,py,r,mysql,postgres,java,terraform,html,css,js)](https://skillicons.dev)
