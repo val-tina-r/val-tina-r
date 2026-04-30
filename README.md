@@ -6,7 +6,7 @@ Valentina</a></h1>
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 
-<h2>Sobre mi 😃</h2>
+<h2> 🚀 Sobre mi </h2>
 <!--Intro start-->
 
 🎓 Estudiante de Ingeniería de Sistemas
@@ -15,4 +15,4 @@ Valentina</a></h1>
 
 💻 Experiencia con Python, SQL, Power BI, análisis de datos, modelamiento y visualización de información
 
-
+<h2> 🚀 Sobre mi </h2>
