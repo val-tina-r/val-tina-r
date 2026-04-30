@@ -8,5 +8,7 @@ Valentina</a></h1>
 
 
 🎓 Estudiante de Ingeniería de Sistemas
+
 📊 Interesada en Análisis de Datos, Modelación Cuantitativa y Toma de Decisiones Basada en Datos
+
 💻 Experiencia con Python, SQL, Power BI y backend
